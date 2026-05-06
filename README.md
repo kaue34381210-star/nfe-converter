@@ -1,2 +1,3 @@
-# nfe-converter
-CLI em Python para converter XML de NF-e em planilhas Excel e CSV — suporte a lote, cabeçalho, itens e tributos detalhados
+# 📄 NF-e Converter
+
+> Converta XMLs de Nota Fiscal Eletrônica em Excel ou CSV direto pelo terminal — um arquivo ou uma pasta inteira de uma vez.
